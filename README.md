@@ -2,7 +2,7 @@
 
 Downloads of the **FASST Hyperion**, a fictional Mach 3+ supersonic transport (FL650+, three engines, 300 passengers) designed by Devinci, for X-Plane 12 on **Windows (64-bit) and macOS (Apple Silicon and Intel)**.
 
-**Latest: [0.2.0](https://github.com/Devinci297/FASST-300-Releases/releases/tag/v0.2.0)** ([download the full ZIP](https://github.com/Devinci297/FASST-300-Releases/releases/download/v0.2.0/FASST300_0.2.0_full.zip), 1.1 GB)
+**[Download the latest release](https://github.com/Devinci297/FASST-300-Releases/releases/latest)**: take `FASST300_<version>_full.zip` (about 1.1 GB) from the Assets list. The other ZIPs there are for the in-sim updater.
 
 ## Install
 
@@ -12,7 +12,7 @@ Downloads of the **FASST Hyperion**, a fictional Mach 3+ supersonic transport (F
 
 One download serves both platforms: X-Plane loads `plugins/fasst300/win_x64` on Windows and `plugins/fasst300/mac_x64` on a Mac. The Mac plugin is one universal file, signed with a Developer ID and notarized by Apple, so no Terminal step is needed.
 
-## What's in 0.2.0
+## What's in the Hyperion
 
 - **FMC:** MCDU MENU, ATSU datalink (CPDLC with a built-in controller, METAR / TAF / ATIS without a logon, Hoppie with a logon), SEC F-PLN, RTA, winds, INIT B, holds, Direct To, offsets.
 - **HUD taxi mode** like a car HUD: route on the ground, taxiway and HOLD SHORT signs, runway exits on the rollout, gate docking guidance.
@@ -20,7 +20,7 @@ One download serves both platforms: X-Plane loads `plugins/fasst300/win_x64` on 
 - **Hands-off crew**, including TAXI ONLY to a gate or runway.
 - **Flight deck:** keyboard drawer that rises over the lap and turns into a meal table, raised armrests, a working coffee cup, new pilot figures.
 
-Full notes on the [release page](https://github.com/Devinci297/FASST-300-Releases/releases/tag/v0.2.0).
+What changed in each version is in the [release notes](https://github.com/Devinci297/FASST-300-Releases/releases).
 
 ## Updates
 
@@ -32,7 +32,7 @@ The component ZIPs and `fasst300_release_manifest.json` on each release are for 
 
 ## Known issues
 
-- **Flickering cockpit screens** come from X-Plane's older plugin drawing bridge, not the aircraft. Open **Settings > Graphics**, tick **Use Zink plugin bridge**, restart X-Plane and load the Hyperion again. If the screens still flicker, or the option is greyed out, post your `Log.txt` (main X-Plane 12 folder) with your graphics card and driver version.
+- **Cockpit screens and X-Plane's Zink plugin bridge.** Since 0.2.1 the aircraft picks how it draws its screens by itself (`screens = auto` in `plugins/fasst300/settings.txt`), so the screens should not flicker either way. With **Use Zink plugin bridge** ticked (**Settings > Graphics**) everything works. Without it, the taxi camera pictures, the PFD airport surfaces and the cabin safety video stay blank: tick the option, restart X-Plane and load the Hyperion again to get them. `Log.txt` (main X-Plane 12 folder) says which path was chosen (`FASST300: screens: ...`). If the screens still flicker, post your `Log.txt` with your graphics card and driver version.
 - **macOS:** the Devinci Charts viewer is Windows-only for now, so the EFB chart pages stay empty on a Mac.
 
 ## Notes
