@@ -2,7 +2,7 @@
 
 Downloads of the **FASST Hyperion**, a fictional Mach 3+ supersonic transport (FL650+, three engines, 300 passengers) designed by Devinci, for X-Plane 12 on **Windows (64-bit) and macOS (Apple Silicon and Intel)**.
 
-**[Download the latest release](https://github.com/Devinci297/FASST-300-Releases/releases/latest)**: take `FASST300_<version>_full.zip` (about 1.1 GB) from the Assets list. The other ZIPs there are for the in-sim updater.
+**[Download the latest release](https://github.com/Devinci297/FASST-300-Releases/releases/latest)**: take `FASST300_<version>_full.zip` (about 1.1 GB) from the Assets list. The airline liveries and the paint kits are separate downloads on the same page. The other ZIPs there are for the in-sim updater.
 
 ## Install
 
@@ -12,9 +12,30 @@ Downloads of the **FASST Hyperion**, a fictional Mach 3+ supersonic transport (F
 
 One download serves both platforms: X-Plane loads `plugins/fasst300/win_x64` on Windows and `plugins/fasst300/mac_x64` on a Mac. The Mac plugin is one universal file, signed with a Developer ID and notarized by Apple, so no Terminal step is needed.
 
+## Airline liveries
+
+Ten airline liveries come as their own download, `FASST300_<version>_airline_liveries.zip`, on the [latest release](https://github.com/Devinci297/FASST-300-Releases/releases/latest): United, American, Japan Airlines, British Airways, Air France, Emirates, Qatar, Singapore, Cathay Pacific and Lufthansa.
+
+1. Download the liveries ZIP (about 2 GB for all ten).
+2. Extract it into `X-Plane 12/Aircraft`, the same way as the aircraft. Its `Devinci_FASST_300/liveries` folders merge into your copy.
+3. Pick the livery in X-Plane's aircraft menu.
+
+Updates keep your liveries. To remove one, delete its folder under `Devinci_FASST_300/liveries`. The airline liveries are fan-made for this free, fictional aircraft; the airline names and logos belong to their owners, who are not connected with this project.
+
+## Paint your own livery
+
+Two paint kits are on the release page:
+
+- `Hyperion_PaintKit_Substance_<version>.zip` for **Adobe Substance 3D Painter**: a ready project with layers for colours, stripes, titles, registrations and logos, the export settings, a drag-and-drop DDS converter and UV guides.
+- `Hyperion_PaintKit_Blender_<version>.zip` for **Blender**: a ready project with Paint and Check modes, a decal projector, Export to DDS and UV guides.
+
+Each kit has a `README_QUICKSTART.md` that goes from opening the project to installing your livery in `Devinci_FASST_300/liveries/<Livery Name>/objects/`. Since 0.3.0 both wings, both fins and the gear doors have their own paint space; liveries made for 0.2.x need repainting there.
+
 ## What's in the Hyperion
 
-- **FMC:** MCDU MENU, ATSU datalink (CPDLC with a built-in controller, METAR / TAF / ATIS without a logon, Hoppie with a logon), SEC F-PLN, RTA, winds, INIT B, holds, Direct To, offsets.
+- **Autopilot:** the Hyperion's own autopilot flies every mode through the fly-by-wire, with latched flight phases, managed speeds, RNAV / RNP approaches with FINAL APP, published missed approaches after a go-around, procedure leg types, engine-out guidance, RNP / ANP and DME/DME updating.
+- **Throttle calibration** for hardware throttles (EFB **SETTINGS > THROTTLE**), with detents the mouse-dragged levers drop into and a click as they do.
+- **FMC:** MCDU MENU, ATSU datalink (CPDLC with a built-in controller, METAR / TAF / ATIS without a logon, Hoppie with a logon), SEC F-PLN, RTA, winds with GFS forecast import, INIT B, holds, Direct To, offsets, PREV / NEXT page keys, approaches drawn to the runway with their missed approach.
 - **HUD taxi mode** like a car HUD: route on the ground, taxiway and HOLD SHORT signs, runway exits on the rollout, gate docking guidance.
 - **Brake to Vacate / Runway Overrun** with wet and contaminated runways from the weather, and their callouts.
 - **Hands-off crew**, including TAXI ONLY to a gate or runway.
