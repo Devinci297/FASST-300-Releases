@@ -2,7 +2,7 @@
 
 Downloads of the **FASST Hyperion**, a fictional Mach 3+ supersonic transport (FL650+, three engines, 300 passengers) designed by Devinci, for X-Plane 12 on **Windows (64-bit) and macOS (Apple Silicon and Intel)**.
 
-**[Download the latest release](https://github.com/Devinci297/FASST-300-Releases/releases/latest)**: take `FASST300_<version>_full.zip` (about 1.1 GB) from the Assets list. The airline liveries and the paint kits are separate downloads on the same page. The other ZIPs there are for the in-sim updater.
+**[Download the latest release](https://github.com/Devinci297/FASST-300-Releases/releases/latest)**: take `FASST300_<version>_full.zip` (about 1.3 GB) from the Assets list. The airline liveries and the paint kits are separate downloads on the same page. The other ZIPs there are for the in-sim updater.
 
 ## Install
 
@@ -29,10 +29,11 @@ Two paint kits are on the release page:
 - `Hyperion_PaintKit_Substance_<version>.zip` for **Adobe Substance 3D Painter**: a ready project with layers for colours, stripes, titles, registrations and logos, the export settings, a drag-and-drop DDS converter and UV guides.
 - `Hyperion_PaintKit_Blender_<version>.zip` for **Blender**: a ready project with Paint and Check modes, a decal projector, Export to DDS and UV guides.
 
-Each kit has a `README_QUICKSTART.md` that goes from opening the project to installing your livery in `Devinci_FASST_300/liveries/<Livery Name>/objects/`. Since 0.3.0 both wings, both fins and the gear doors have their own paint space; liveries made for 0.2.x need repainting there.
+Kits 1.1 (with 0.3.1) have the cleaned surface detail, lighter panel lines and a light outflow valve texture. Each kit has a `README_QUICKSTART.md` that goes from opening the project to installing your livery in `Devinci_FASST_300/liveries/<Livery Name>/objects/`. Since 0.3.0 both wings, both fins and the gear doors have their own paint space; liveries made for 0.2.x need repainting there.
 
 ## What's in the Hyperion
 
+- **Navigraph Charts on the EFB and cockpit screens** (Windows): the CHARTS page shows charts.navigraph.com full screen; sign in once with your own Navigraph account, no keys or extra software.
 - **Autopilot:** the Hyperion's own autopilot flies every mode through the fly-by-wire, with latched flight phases, managed speeds, RNAV / RNP approaches with FINAL APP, published missed approaches after a go-around, procedure leg types, engine-out guidance, RNP / ANP and DME/DME updating.
 - **Throttle calibration** for hardware throttles (EFB **SETTINGS > THROTTLE**), with detents the mouse-dragged levers drop into and a click as they do.
 - **FMC:** MCDU MENU, ATSU datalink (CPDLC with a built-in controller, METAR / TAF / ATIS without a logon, Hoppie with a logon), SEC F-PLN, RTA, winds with GFS forecast import, INIT B, holds, Direct To, offsets, PREV / NEXT page keys, approaches drawn to the runway with their missed approach.
@@ -54,7 +55,7 @@ The component ZIPs and `fasst300_release_manifest.json` on each release are for 
 ## Known issues
 
 - **Cockpit screens and X-Plane's Zink plugin bridge.** Since 0.2.1 the aircraft picks how it draws its screens by itself (`screens = auto` in `plugins/fasst300/settings.txt`), so the screens should not flicker either way. With **Use Zink plugin bridge** ticked (**Settings > Graphics**) everything works. Without it, the taxi camera pictures, the PFD airport surfaces and the cabin safety video stay blank: tick the option, restart X-Plane and load the Hyperion again to get them. `Log.txt` (main X-Plane 12 folder) says which path was chosen (`FASST300: screens: ...`). If the screens still flicker, post your `Log.txt` with your graphics card and driver version.
-- **macOS:** the Devinci Charts viewer is Windows-only for now, so the EFB chart pages stay empty on a Mac.
+- **macOS:** the Navigraph Charts page and the Devinci Charts viewer are Windows-only for now, so the EFB chart pages show a notice on a Mac. Use Navigraph Charts in your browser meanwhile.
 
 ## Notes
 
