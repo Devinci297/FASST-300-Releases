@@ -16,7 +16,7 @@ One download serves both platforms: X-Plane loads `plugins/fasst300/win_x64` on 
 
 Ten airline liveries come as their own download, `FASST300_<version>_airline_liveries.zip`, on the [latest release](https://github.com/Devinci297/FASST-300-Releases/releases/latest): United, American, Japan Airlines, British Airways, Air France, Emirates, Qatar, Singapore, Cathay Pacific and Lufthansa.
 
-1. Download the liveries ZIP (about 2 GB for all ten).
+1. Download the liveries ZIP (about 170 MB for all ten).
 2. Extract it into `X-Plane 12/Aircraft`, the same way as the aircraft. Its `Devinci_FASST_300/liveries` folders merge into your copy.
 3. Pick the livery in X-Plane's aircraft menu.
 
