@@ -35,10 +35,11 @@ Kits 1.1 (with 0.3.1) have the cleaned surface detail, lighter panel lines and a
 
 - **Navigraph Charts on the EFB and cockpit screens** (Windows): the CHARTS page shows charts.navigraph.com full screen; sign in once with your own Navigraph account, no keys or extra software.
 - **Autopilot:** the Hyperion's own autopilot flies every mode through the fly-by-wire, with latched flight phases, managed speeds, RNAV / RNP approaches with FINAL APP, published missed approaches after a go-around, procedure leg types, engine-out guidance, RNP / ANP and DME/DME updating.
-- **Throttle calibration** for hardware throttles (EFB **SETTINGS > THROTTLE**), with detents the mouse-dragged levers drop into and a click as they do.
+- **Throttle calibration** for hardware throttles (EFB **SETTINGS > THROTTLE**), with detents the mouse-dragged levers drop into and a click as they do. The thrust levers move back to REV / FULL in reverse.
+- **EFB SETTINGS > SIM:** ADIRS alignment time (real, fast, instant), refuel speed, THR RED / ACC heights, linked baro knobs and FD / LS buttons, TCAS autopilot, FLS, an L/DEV scale, and **weights in kg or lb** on every page. **Use yaw axis as tiller** is under NOSEWHEEL STEERING.
 - **FMC:** MCDU MENU, ATSU datalink (CPDLC with a built-in controller, METAR / TAF / ATIS without a logon, Hoppie with a logon), SEC F-PLN, RTA, winds with GFS forecast import, INIT B, holds, Direct To, offsets, PREV / NEXT page keys, approaches drawn to the runway with their missed approach.
-- **HUD taxi mode** like a car HUD: route on the ground, taxiway and HOLD SHORT signs, runway exits on the rollout, gate docking guidance.
-- **Brake to Vacate / Runway Overrun** with wet and contaminated runways from the weather, and their callouts.
+- **HUD taxi mode** like a car HUD: route on the ground, the next turn and the taxiway after it (`[A]<----`), an arrow back to the path in a turn, HOLD SHORT signs, runway exits on the rollout, gate docking guidance.
+- **Brake to Vacate / Runway Overrun:** pick the exit on the ND (BTV key) for the FMS arrival runway, set the runway condition (AUTO, DRY, WET, CONTAM), and the taxi route to the gate starts from that exit. Callouts included.
 - **Hands-off crew**, including TAXI ONLY to a gate or runway.
 - **Flight deck:** keyboard drawer that rises over the lap and turns into a meal table, raised armrests, a working coffee cup, new pilot figures.
 
