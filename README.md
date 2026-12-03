@@ -41,7 +41,12 @@ Kits 1.1 (with 0.3.1) have the cleaned surface detail, lighter panel lines and a
 - **HUD taxi mode** like a car HUD: route on the ground, the next turn and the taxiway after it (`[A]<----`), an arrow back to the path in a turn, HOLD SHORT signs, runway exits on the rollout, gate docking guidance.
 - **Brake to Vacate / Runway Overrun:** pick the exit on the ND (BTV key) for the FMS arrival runway, set the runway condition (AUTO, DRY, WET, CONTAM), and the taxi route to the gate starts from that exit. Callouts included.
 - **Hands-off crew**, including TAXI ONLY to a gate or runway.
-- **Flight deck:** keyboard drawer that rises over the lap and turns into a meal table, raised armrests, a working coffee cup, new pilot figures.
+- **Pitch trim:** AUTO TRIM sets the take-off trim on the ground from the FMS or the CG, the PFD shows PITCH TRIM in degrees with the take-off band, and the trim wheels scroll or drag.
+- **Cost index sets the cruise Mach:** CI 0 = M2.70, CI 50 = M3.00 (default), CI 999 = M3.40, with an optional auto step climb.
+- **ECAM:** two chronographs (CHR 1 / CHR 2), reheat time, CG RANGE on the CRUISE page, automatic APU, ENGINE and F/CTL pages.
+- **Cabin PA** in the captain's voice, with the live altitude and Mach in the cruise and descent announcements.
+- **Flight deck:** keyboard drawer that rises over the lap and turns into a meal table, raised armrests, a working coffee cup, new pilot figures, a rearranged pedestal with the speed brake and flap levers beside the centre column.
+- **Ground crew:** ramp agent, wing walkers and tug driver with animated hands and wands.
 
 What changed in each version is in the [release notes](https://github.com/Devinci297/FASST-300-Releases/releases).
 
