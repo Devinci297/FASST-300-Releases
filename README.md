@@ -12,6 +12,11 @@ Downloads of the **FASST Hyperion**, a fictional Mach 3+ supersonic transport (F
 
 One download serves both platforms: X-Plane loads `plugins/fasst300/win_x64` on Windows and `plugins/fasst300/mac_x64` on a Mac. The Mac plugin is one universal file, signed with a Developer ID and notarized by Apple, so no Terminal step is needed.
 
+## Cockpit hardware profiles
+
+- **Stream Deck XL** — Open the package in PilotsDeck 0.8.9 Profile Manager, accept the Stream Deck import and enable the X-Plane Web API in PilotsDeck. The 49-page profile includes live FCU readouts, independently lit annunciators and animated cockpit controls. [Download the Stream Deck XL profile (.ppp)](https://github.com/Devinci297/FASST-300-Releases/releases/download/v0.4.0/FASST.Hyperion.XL.ppp)
+- **miniCOCKPIT miniFCU** — With MobiFlight firmware on the miniFCU, close the miniCOCKPIT Data Link Software and open the profile in MobiFlight Connector. Assign your board serial, load the Hyperion and select **Run**. EXPED operates ALT HOLD, and METRIC ALT switches TRUE/MAG. [Download the miniFCU profile (.mcc)](https://github.com/Devinci297/FASST-300-Releases/releases/download/v0.4.0/FASST.Hyperion.miniFCU.mcc)
+
 ## Airline liveries
 
 Ten airline liveries come as their own download, `FASST300_<version>_airline_liveries.zip`, on the [latest release](https://github.com/Devinci297/FASST-300-Releases/releases/latest): United, American, Japan Airlines, British Airways, Air France, Emirates, Qatar, Singapore, Cathay Pacific and Lufthansa.
