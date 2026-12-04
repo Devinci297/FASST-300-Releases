@@ -23,6 +23,36 @@ This animation uses sample inputs to show the battery annunciators, AP1 lamp, pa
 ![Animated Hyperion battery annunciators, AP1 lamp, parking brake and landing gear lever](previews/stream-deck-xl/xl-controls.gif)
 
 - **Stream Deck XL** — Open the package in PilotsDeck 0.8.9 Profile Manager, accept the Stream Deck import and enable the X-Plane Web API in PilotsDeck. The 49-page profile includes live FCU readouts, independently lit annunciators and animated cockpit controls. [Download the Stream Deck XL profile (.ppp)](https://github.com/Devinci297/FASST-300-Releases/releases/download/v0.4.0/FASST.Hyperion.XL.ppp)
+
+### miniFCU control map
+
+![Hyperion miniFCU control map showing four push-pull knobs, the altitude increment ring, and nine buttons](previews/minifcu/control-map.png)
+
+<details>
+<summary>Read the miniFCU assignments as text</summary>
+
+| Knob | Turn | Push | Pull |
+| --- | --- | --- | --- |
+| SPD | Set indicated airspeed or Mach | Use managed speed | Use selected speed |
+| HDG | Set heading or track | Follow the flight plan (LNAV) | Fly the selected heading or track |
+| ALT | Set target altitude | Use managed climb or descent (VNAV) | Use open climb or descent |
+| V/S | Set vertical speed or flight path angle | Level off | Engage the selected vertical mode |
+
+The **ALT outer ring** sets each altitude-knob click to 100 or 1,000 feet.
+
+| Button | Hyperion assignment |
+| --- | --- |
+| SPD/MACH | Switch between indicated airspeed and Mach. |
+| HDG/TRK (V/S/FPA) | Switch between heading and vertical speed, or track and flight path angle. |
+| AP1 / AP2 | Toggle autopilot 1 or autopilot 2, respectively. |
+| A/THR | Toggle autothrust. |
+| LOC | Select localizer mode. |
+| APPR | Select approach mode. |
+| EXPED | Select altitude hold. The button light follows the ALT HOLD lamp. |
+| METRIC ALT | Switch the heading reference between true and magnetic. |
+
+</details>
+
 - **miniCOCKPIT miniFCU** — With MobiFlight firmware on the miniFCU, close the miniCOCKPIT Data Link Software and open the profile in MobiFlight Connector. Assign your board serial, load the Hyperion and select **Run**. EXPED operates ALT HOLD, and METRIC ALT switches TRUE/MAG. [Download the miniFCU profile (.mcc)](https://github.com/Devinci297/FASST-300-Releases/releases/download/v0.4.0/FASST.Hyperion.miniFCU.mcc)
 
 ## Airline liveries
