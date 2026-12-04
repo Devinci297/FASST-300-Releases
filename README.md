@@ -14,6 +14,14 @@ One download serves both platforms: X-Plane loads `plugins/fasst300/win_x64` on 
 
 ## Cockpit hardware profiles
 
+The XL home page puts FCU targets and master alerts across the top, with system folders below and frequently used cockpit controls along the bottom.
+
+![Stream Deck XL home layout with 32 keys in four rows of eight](previews/stream-deck-xl/xl-layout.png)
+
+This animation uses sample inputs to show the battery annunciators, AP1 lamp, parking brake and landing gear lever changing state.
+
+![Animated Hyperion battery annunciators, AP1 lamp, parking brake and landing gear lever](previews/stream-deck-xl/xl-controls.gif)
+
 - **Stream Deck XL** — Open the package in PilotsDeck 0.8.9 Profile Manager, accept the Stream Deck import and enable the X-Plane Web API in PilotsDeck. The 49-page profile includes live FCU readouts, independently lit annunciators and animated cockpit controls. [Download the Stream Deck XL profile (.ppp)](https://github.com/Devinci297/FASST-300-Releases/releases/download/v0.4.0/FASST.Hyperion.XL.ppp)
 - **miniCOCKPIT miniFCU** — With MobiFlight firmware on the miniFCU, close the miniCOCKPIT Data Link Software and open the profile in MobiFlight Connector. Assign your board serial, load the Hyperion and select **Run**. EXPED operates ALT HOLD, and METRIC ALT switches TRUE/MAG. [Download the miniFCU profile (.mcc)](https://github.com/Devinci297/FASST-300-Releases/releases/download/v0.4.0/FASST.Hyperion.miniFCU.mcc)
 
