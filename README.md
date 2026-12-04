@@ -2,7 +2,7 @@
 
 Downloads of the **FASST Hyperion**, a fictional Mach 3+ supersonic transport (FL650+, three engines, 300 passengers) designed by Devinci, for X-Plane 12 on **Windows (64-bit) and macOS (Apple Silicon and Intel)**.
 
-**[Download the latest release](https://github.com/Devinci297/FASST-300-Releases/releases/latest)**: take `FASST300_<version>_full.zip` (about 1.3 GB) from the Assets list. The airline liveries and the paint kits are separate downloads on the same page. The other ZIPs there are for the in-sim updater.
+**[Download the latest release](https://github.com/Devinci297/FASST-300-Releases/releases/latest)**: take `FASST300_<version>_full.zip` (about 1.4 GB) from the Assets list. The airline liveries and the paint kits are separate downloads on the same page. The other ZIPs there are for the in-sim updater.
 
 ## Install
 
@@ -11,6 +11,13 @@ Downloads of the **FASST Hyperion**, a fictional Mach 3+ supersonic transport (F
 3. Start X-Plane and load the Hyperion.
 
 One download serves both platforms: X-Plane loads `plugins/fasst300/win_x64` on Windows and `plugins/fasst300/mac_x64` on a Mac. The Mac plugin is one universal file, signed with a Developer ID and notarized by Apple, so no Terminal step is needed.
+
+## Flight Crew Operating Manual
+
+The Hyperion comes with an illustrated **Flight Crew Operating Manual** (FCOM, about 160 pages): limitations, every system by ATA chapter, the flight deck panel by panel, normal procedures and checklists, every ECAM procedure, performance, a simulator guide and the commands and datarefs for hardware builders.
+
+- **In the aircraft:** `Devinci_FASST_300/Documents/FASST300_FCOM.pdf`, and on both EFBs under **MANUAL** (contents by chapter, page keys, zoom, drag to move round a page).
+- **On its own:** `FASST300_<version>_FCOM.pdf` on the [latest release](https://github.com/Devinci297/FASST-300-Releases/releases/latest).
 
 ## Cockpit hardware profiles
 
@@ -46,6 +53,7 @@ Kits 1.1 (with 0.3.1) have the cleaned surface detail, lighter panel lines and a
 
 ## What's in the Hyperion
 
+- **Flight Crew Operating Manual** in the aircraft folder and on the EFB **MANUAL** page.
 - **Navigraph Charts on the EFB and cockpit screens** (Windows): the CHARTS page shows charts.navigraph.com full screen; sign in once with your own Navigraph account, no keys or extra software.
 - **Autopilot:** the Hyperion's own autopilot flies every mode through the fly-by-wire, with latched flight phases, managed speeds, RNAV / RNP approaches with FINAL APP, published missed approaches after a go-around, procedure leg types, engine-out guidance, RNP / ANP and DME/DME updating.
 - **Throttle calibration** for hardware throttles (EFB **SETTINGS > THROTTLE**), with detents the mouse-dragged levers drop into and a click as they do. The thrust levers move back to REV / FULL in reverse.
@@ -58,7 +66,7 @@ Kits 1.1 (with 0.3.1) have the cleaned surface detail, lighter panel lines and a
 - **Cost index sets the cruise Mach:** CI 0 = M2.70, CI 50 = M3.00 (default), CI 999 = M3.40, with an optional auto step climb.
 - **ECAM:** two chronographs (CHR 1 / CHR 2), reheat time, CG RANGE on the CRUISE page, automatic APU, ENGINE and F/CTL pages.
 - **Cabin PA** in the captain's voice, with the live altitude and Mach in the cruise and descent announcements.
-- **Flight deck:** keyboard drawer that rises over the lap and turns into a meal table, raised armrests, a working coffee cup, new pilot figures, a rearranged pedestal with the speed brake and flap levers beside the centre column.
+- **Flight deck:** keyboard drawer that rises over the lap and turns into a meal table, raised armrests, a working coffee cup, new pilot figures, a rearranged pedestal with the speed brake and flap levers beside the centre column, and ENG MASTER switches with FIRE / FAULT lights that move when the crew starts or shuts down the engines.
 - **Ground crew:** ramp agent, wing walkers and tug driver with animated hands and wands.
 
 What changed in each version is in the [release notes](https://github.com/Devinci297/FASST-300-Releases/releases).
