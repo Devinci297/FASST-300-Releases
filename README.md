@@ -21,7 +21,9 @@ The Hyperion comes with an illustrated **Flight Crew Operating Manual** (FCOM, a
 
 ## Cockpit hardware profiles
 
-The XL home page puts FCU targets and master alerts across the top, with system folders below and frequently used cockpit controls along the bottom.
+On the XL home page, **ALL IN/AWAY** calls every ground service or sends them away if any have been called. **PLAN PUSH** opens the overhead planner. **CALL / START PUSH** and **STOP PUSH** operate the tug and show its phase.
+
+During flight, the second row gives you AP1, autothrust, LNAV, VNAV, LOC, APPR and both flap directions. The third row puts landing and nose lights beside the ECAM checklist controls. Open a checklist, move to the previous or next item, or check the current item directly from home.
 
 ![Stream Deck XL home layout with 32 keys in four rows of eight](previews/stream-deck-xl/xl-layout.png)
 
@@ -33,7 +35,7 @@ The Doors and ground page uses the aircraft’s sidebar icons. Door keys show **
 
 ![XL door, stairs, ground power and chock keys cycling through sample aircraft states](previews/stream-deck-xl/ground-controls.gif)
 
-- **Stream Deck XL 1.1.0** — Open the package in PilotsDeck 0.8.9 Profile Manager, accept the Stream Deck import and enable the X-Plane Web API in PilotsDeck. The 49-page profile includes live FCU readouts, independently lit annunciators and animated cockpit controls. [Download the Stream Deck XL profile (.ppp)](https://github.com/Devinci297/FASST-300-Releases/releases/download/v0.4.0/FASST.Hyperion.XL.1.1.0.ppp)
+- **Stream Deck XL 1.2.0** — Open the package in PilotsDeck 0.8.9 Profile Manager, accept the Stream Deck import and enable the X-Plane Web API in PilotsDeck. The 50-page profile includes live FCU readouts, independently lit annunciators and animated cockpit controls. [Download the Stream Deck XL profile (.ppp)](https://github.com/Devinci297/FASST-300-Releases/releases/download/v0.4.0/FASST.Hyperion.XL.1.2.0.ppp)
 
 ### miniFCU control map
 
