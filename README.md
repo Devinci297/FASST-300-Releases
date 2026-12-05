@@ -21,23 +21,23 @@ The Hyperion comes with an illustrated **Flight Crew Operating Manual** (FCOM, a
 
 ## Cockpit hardware profiles
 
-On the XL home page, **ALL IN/AWAY** calls every ground service or sends them away if any have been called. **PLAN PUSH** opens the overhead planner. **CALL / START PUSH** and **STOP PUSH** operate the tug and show its phase.
+**CABIN SIGNS** operates the seat-belt and no-mobile selectors together. Each tap cycles both through OFF → AUTO → ON → OFF. If they differ, the next tap sets both to ON. The key shows both settings. Aircraft releases 0.4.0 and 0.4.1 label the second selector NO SMOKING.
 
-The bottom-left keys are **BEACON**, **NAV LIGHTS**, **LAND LIGHTS**, **NOSE LIGHTS**, **DOME LIGHT** and the **LIGHTING** folder. Tap **DOME LIGHT** to bring the cockpit dome to full brightness or switch it off. The key shows whether the dome is lit.
+**T.O CONFIG** runs the takeoff configuration test. **SPD BRK ARM** stays on Home with ARMED / DISARMED feedback. Flaps and speedbrake extension use your hardware assignments. The bottom-left lighting group contains **BEACON**, **NAV LIGHTS**, **STROBE** (OFF / AUTO / ON), **LAND LIGHTS**, **NOSE LIGHTS**, **DOME LIGHT** and the **LIGHTING** folder.
 
-The top row has one cycling **FLAPS** key (UP → 1 → 2 → 3 → FULL → UP), **SPEEDBRAKE**, a separate **SPD BRK ARM** key, **AUTOBRAKE**, direct **BTV** selection, **BTV EXITS**, and the captain’s **HUD** and **HUD MODE** keys. The second row pairs APU master, start and bleed with the checklist controls. FCU readouts and controls are under **Systems → Flight guidance → FCU**.
+**EFIS RANGE** shows the captain’s ND range in nautical miles. Tap to increase it, or hold for half a second and release to decrease it. **ND MODE** opens ARC, ROSE and PLAN. **ALL IN/AWAY** operates the ground services. Open **PUSHBACK** for the planner, call/start, stop, resume, direction presets and spot selection.
 
 ![Stream Deck XL home layout with 32 keys in four rows of eight](previews/stream-deck-xl/xl-layout.png)
 
-The animation shows the packaged key faces responding to sample flap, speedbrake, dome light, battery, AP1, parking brake and landing gear states.
+The animation uses sample aircraft states for T.O CONFIG, both cabin-sign selectors, speedbrake arming, dome and strobe lights, EFIS range, battery, AP1, parking brake and gear.
 
-![Animated flap detents, speedbrake position and arming, dome light, annunciators and levers](previews/stream-deck-xl/xl-controls.gif)
+![Animated XL cabin signs, speedbrake arming, ECAM test, EFIS range, lights and cockpit controls](previews/stream-deck-xl/xl-controls.gif)
 
 The Doors and ground page uses the aircraft’s sidebar icons. Door keys show **CLOSED**, **OPENING**, **OPEN** and **CLOSING**. Vehicle keys show arrival, docking and departure. The wheel chocks show when they are being set or removed.
 
 ![XL door, stairs, ground power and chock keys cycling through sample aircraft states](previews/stream-deck-xl/ground-controls.gif)
 
-- **Stream Deck XL 1.3.0** — Open the package in PilotsDeck 0.8.9 Profile Manager, accept the Stream Deck import and enable the X-Plane Web API in PilotsDeck. The 50-page profile includes live FCU readouts, independently lit annunciators and animated cockpit controls. [Download the Stream Deck XL profile (.ppp)](https://github.com/Devinci297/FASST-300-Releases/releases/download/v0.4.0/FASST.Hyperion.XL.1.3.0.ppp)
+- **Stream Deck XL 1.4.0** — Open the package in PilotsDeck 0.8.9 Profile Manager, accept the Stream Deck import and enable the X-Plane Web API in PilotsDeck. The 51-page profile includes live FCU readouts, independently lit annunciators and animated cockpit controls. [Download the Stream Deck XL profile (.ppp)](https://github.com/Devinci297/FASST-300-Releases/releases/download/v0.4.0/FASST.Hyperion.XL.1.4.0.ppp)
 
 ### miniFCU control map
 
