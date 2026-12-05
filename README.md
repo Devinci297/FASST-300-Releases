@@ -25,7 +25,7 @@ The Hyperion comes with an illustrated **Flight Crew Operating Manual** (FCOM, a
 
 **T.O CONFIG** runs the takeoff configuration test. **SPD BRK ARM** stays on Home with ARMED / DISARMED feedback. Flaps and speedbrake extension use your hardware assignments. The bottom-left lighting group contains **BEACON**, **NAV LIGHTS**, **STROBE** (OFF / AUTO / ON), **LAND LIGHTS**, **NOSE LIGHTS**, **DOME LIGHT** and the **LIGHTING** folder.
 
-**EFIS RANGE** shows the captain’s ND range in nautical miles. Tap to increase it, or hold for half a second and release to decrease it. **ND MODE** opens ARC, ROSE and PLAN. **ALL IN/AWAY** operates the ground services. Open **PUSHBACK** for the planner, call/start, stop, resume, direction presets and spot selection.
+**EFIS RANGE** shows the captain’s ND range in nautical miles. Tap to increase it, or hold for half a second and release to decrease it. **ND MODE** cycles the captain’s display through ARC, ROSE and PLAN from Home. Its label shows the next selection. **AUTOBRAKE** turns the cockpit selector through OFF, BTV, LO, MED and HI. **BTV** selects the BTV detent directly and shows SELECTED until the aircraft reports ARMED, BRAKING or DONE. **ALL IN/AWAY** operates the ground services. Open **PUSHBACK** for the planner, call/start, stop, resume, direction presets and spot selection.
 
 ![Stream Deck XL home layout with 32 keys in four rows of eight](previews/stream-deck-xl/xl-layout.png)
 
@@ -37,7 +37,7 @@ The Doors and ground page uses the aircraft’s sidebar icons. Door keys show **
 
 ![XL door, stairs, ground power and chock keys cycling through sample aircraft states](previews/stream-deck-xl/ground-controls.gif)
 
-- **Stream Deck XL 1.4.0** — Open the package in PilotsDeck 0.8.9 Profile Manager, accept the Stream Deck import and enable the X-Plane Web API in PilotsDeck. The 51-page profile includes live FCU readouts, independently lit annunciators and animated cockpit controls. [Download the Stream Deck XL profile (.ppp)](https://github.com/Devinci297/FASST-300-Releases/releases/download/v0.4.0/FASST.Hyperion.XL.1.4.0.ppp)
+- **Stream Deck XL 1.4.1** — Open the package in PilotsDeck 0.8.9 Profile Manager, accept the Stream Deck import and enable the X-Plane Web API in PilotsDeck. The 50-page profile includes live FCU readouts, independently lit annunciators and animated cockpit controls. [Download the Stream Deck XL profile (.ppp)](https://github.com/Devinci297/FASST-300-Releases/releases/download/v0.4.0/FASST.Hyperion.XL.1.4.1.ppp)
 
 ### miniFCU control map
 
