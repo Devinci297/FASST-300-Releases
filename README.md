@@ -23,19 +23,21 @@ The Hyperion comes with an illustrated **Flight Crew Operating Manual** (FCOM, a
 
 On the XL home page, **ALL IN/AWAY** calls every ground service or sends them away if any have been called. **PLAN PUSH** opens the overhead planner. **CALL / START PUSH** and **STOP PUSH** operate the tug and show its phase.
 
-During flight, the second row gives you AP1, autothrust, LNAV, VNAV, LOC, APPR and both flap directions. The third row puts landing and nose lights beside the ECAM checklist controls. Open a checklist, move to the previous or next item, or check the current item directly from home.
+The bottom-left keys are **BEACON**, **NAV LIGHTS**, **LAND LIGHTS**, **NOSE LIGHTS**, **DOME LIGHT** and the **LIGHTING** folder. Tap **DOME LIGHT** to bring the cockpit dome to full brightness or switch it off. The key shows whether the dome is lit.
+
+The top row has one cycling **FLAPS** key (UP → 1 → 2 → 3 → FULL → UP), **SPEEDBRAKE**, a separate **SPD BRK ARM** key, **AUTOBRAKE**, direct **BTV** selection, **BTV EXITS**, and the captain’s **HUD** and **HUD MODE** keys. The second row pairs APU master, start and bleed with the checklist controls. FCU readouts and controls are under **Systems → Flight guidance → FCU**.
 
 ![Stream Deck XL home layout with 32 keys in four rows of eight](previews/stream-deck-xl/xl-layout.png)
 
-This animation uses sample inputs to show the battery annunciators, AP1 lamp, parking brake and landing gear lever changing state.
+The animation shows the packaged key faces responding to sample flap, speedbrake, dome light, battery, AP1, parking brake and landing gear states.
 
-![Animated Hyperion battery annunciators, AP1 lamp, parking brake and landing gear lever](previews/stream-deck-xl/xl-controls.gif)
+![Animated flap detents, speedbrake position and arming, dome light, annunciators and levers](previews/stream-deck-xl/xl-controls.gif)
 
 The Doors and ground page uses the aircraft’s sidebar icons. Door keys show **CLOSED**, **OPENING**, **OPEN** and **CLOSING**. Vehicle keys show arrival, docking and departure. The wheel chocks show when they are being set or removed.
 
 ![XL door, stairs, ground power and chock keys cycling through sample aircraft states](previews/stream-deck-xl/ground-controls.gif)
 
-- **Stream Deck XL 1.2.0** — Open the package in PilotsDeck 0.8.9 Profile Manager, accept the Stream Deck import and enable the X-Plane Web API in PilotsDeck. The 50-page profile includes live FCU readouts, independently lit annunciators and animated cockpit controls. [Download the Stream Deck XL profile (.ppp)](https://github.com/Devinci297/FASST-300-Releases/releases/download/v0.4.0/FASST.Hyperion.XL.1.2.0.ppp)
+- **Stream Deck XL 1.3.0** — Open the package in PilotsDeck 0.8.9 Profile Manager, accept the Stream Deck import and enable the X-Plane Web API in PilotsDeck. The 50-page profile includes live FCU readouts, independently lit annunciators and animated cockpit controls. [Download the Stream Deck XL profile (.ppp)](https://github.com/Devinci297/FASST-300-Releases/releases/download/v0.4.0/FASST.Hyperion.XL.1.3.0.ppp)
 
 ### miniFCU control map
 
