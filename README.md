@@ -29,7 +29,11 @@ This animation uses sample inputs to show the battery annunciators, AP1 lamp, pa
 
 ![Animated Hyperion battery annunciators, AP1 lamp, parking brake and landing gear lever](previews/stream-deck-xl/xl-controls.gif)
 
-- **Stream Deck XL** — Open the package in PilotsDeck 0.8.9 Profile Manager, accept the Stream Deck import and enable the X-Plane Web API in PilotsDeck. The 49-page profile includes live FCU readouts, independently lit annunciators and animated cockpit controls. [Download the Stream Deck XL profile (.ppp)](https://github.com/Devinci297/FASST-300-Releases/releases/download/v0.4.0/FASST.Hyperion.XL.ppp)
+The Doors and ground page uses the aircraft’s sidebar icons. Door keys show **CLOSED**, **OPENING**, **OPEN** and **CLOSING**. Vehicle keys show arrival, docking and departure. The wheel chocks show when they are being set or removed.
+
+![XL door, stairs, ground power and chock keys cycling through sample aircraft states](previews/stream-deck-xl/ground-controls.gif)
+
+- **Stream Deck XL 1.1.0** — Open the package in PilotsDeck 0.8.9 Profile Manager, accept the Stream Deck import and enable the X-Plane Web API in PilotsDeck. The 49-page profile includes live FCU readouts, independently lit annunciators and animated cockpit controls. [Download the Stream Deck XL profile (.ppp)](https://github.com/Devinci297/FASST-300-Releases/releases/download/v0.4.0/FASST.Hyperion.XL.1.1.0.ppp)
 
 ### miniFCU control map
 
