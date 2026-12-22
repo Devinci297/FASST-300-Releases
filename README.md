@@ -98,10 +98,13 @@ Kits 1.1 (with 0.3.1) have the cleaned surface detail, lighter panel lines and a
 - **Autopilot:** the Hyperion's own autopilot flies every mode through the fly-by-wire, with latched flight phases, managed speeds, RNAV / RNP approaches with FINAL APP, published missed approaches after a go-around, procedure leg types, engine-out guidance, RNP / ANP and DME/DME updating.
 - **Throttle calibration** for hardware throttles (EFB **SETTINGS > THROTTLE**), with detents the mouse-dragged levers drop into and a click as they do. The thrust levers move back to REV / FULL in reverse.
 - **EFB SETTINGS > SIM:** ADIRS alignment time (real, fast, instant), refuel speed, THR RED / ACC heights, linked baro knobs and FD / LS buttons, TCAS autopilot, FLS, an L/DEV scale, and **weights in kg or lb** on every page. **Use yaw axis as tiller** is under NOSEWHEEL STEERING.
+- **Routes from AIRAC data:** EFB **FLIGHT PLANS > CREATE** builds a route with a SID, airways and a STAR from the navigation data installed in X-Plane. CREATE ON SIMBRIEF is beside it.
+- **Engine display** with a thrust gauge and reheat segment per engine, and EGT, N1, N2 and fuel flow on shared scales.
+- **Pop-out screens:** Alt + right click a cockpit screen, or click the top-left screw of its bezel, to open or close it in its own window.
 - **FMC:** MCDU MENU, ATSU datalink (CPDLC with a built-in controller, METAR / TAF / ATIS without a logon, Hoppie with a logon), SEC F-PLN, RTA, winds with GFS forecast import, INIT B, holds, Direct To, offsets, PREV / NEXT page keys, approaches drawn to the runway with their missed approach.
 - **HUD taxi mode** like a car HUD: route on the ground, the next turn and the taxiway after it (`[A]<----`), an arrow back to the path in a turn, HOLD SHORT signs, runway exits on the rollout, gate docking guidance.
 - **Brake to Vacate / Runway Overrun:** pick the exit on the ND (BTV key) for the FMS arrival runway, set the runway condition (AUTO, DRY, WET, CONTAM), and the taxi route to the gate starts from that exit. Callouts included.
-- **Hands-off crew**, including TAXI ONLY to a gate or runway.
+- **Hands-off crew** from the gate: ground services, refuelling, PFD and FCU setup, pushback talk with the ground crew, engine start during the push, and a taxi path on the ND. TAXI ONLY to a gate or runway is included.
 - **Pitch trim:** AUTO TRIM sets the take-off trim on the ground from the FMS or the CG, the PFD shows PITCH TRIM in degrees with the take-off band, and the trim wheels scroll or drag.
 - **Cost index sets the cruise Mach:** CI 0 = M2.70, CI 50 = M3.00 (default), CI 999 = M3.40, with an optional auto step climb.
 - **ECAM:** two chronographs (CHR 1 / CHR 2), reheat time, CG RANGE on the CRUISE page, automatic APU, ENGINE and F/CTL pages.
